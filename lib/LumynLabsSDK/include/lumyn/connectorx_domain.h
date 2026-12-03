@@ -598,7 +598,7 @@ static LUMYN_CODE_CONSTEXPR inline uint32_t connectorx_animation_default_color(c
     case CONNECTORX_ANIMATION_SNAKE: return 3407718u;
     case CONNECTORX_ANIMATION_DIGITAL_RAIN: return 65345u;
     case CONNECTORX_ANIMATION_DROPS: return 2011852u;
-    case CONNECTORX_ANIMATION_MONITOR: return 5168051u;
+    case CONNECTORX_ANIMATION_MONITOR: return 16711680u;
     case CONNECTORX_ANIMATION_BOUNCING_BALLS: return 16727532u;
     default: return 0;
   }

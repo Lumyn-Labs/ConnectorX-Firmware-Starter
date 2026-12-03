@@ -6,9 +6,9 @@
 
 // SDK version: the firmware release the SDK was built from.
 #define CX_SDK_VERSION_MAJOR 4
-#define CX_SDK_VERSION_MINOR 4
+#define CX_SDK_VERSION_MINOR 5
 #define CX_SDK_VERSION_PATCH 0
-#define CX_SDK_VERSION_STRING "4.4.0"
+#define CX_SDK_VERSION_STRING "4.5.0"
 
 // Board Variant Identifier
 #define CX_SDK_VARIANT "cx"
