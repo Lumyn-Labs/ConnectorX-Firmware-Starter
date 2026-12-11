@@ -30,17 +30,15 @@ jobs:
           body: |
             ## ConnectorX Custom Firmware Starter v${{ steps.ver.outputs.version }}
             
-            ### Quick Start (Ready to Go!)
+            ### Quick Start
             ```bash
             git clone https://github.com/${{ github.repository }}.git
             cd ConnectorX-Firmware-Starter
             pio run -t upload
             ```
             
-            The SDK and all dependencies are included - just clone and build!
-            
             ### Recovery Firmware
-            Download `firmware.uf2` below to restore your ConnectorX to factory defaults:
+            Download `firmware.uf2` below to restore your ConnectorX:
             1. Hold BOOTSEL, press and release RST, then release BOOTSEL
             2. Copy `firmware.uf2` to the drive that appears
             
