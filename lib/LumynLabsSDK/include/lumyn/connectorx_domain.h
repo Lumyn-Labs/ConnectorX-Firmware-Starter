@@ -16,6 +16,13 @@
 #define LUMYN_CODE_CHECK_SIZE(type, size) \
   typedef char type##_has_wrong_size[sizeof(type) == (size) ? 1 : -1]
 
+// Which board a device is: the SKU its handshake answers with.
+typedef enum connectorx_product {
+  CONNECTORX_PRODUCT_CONNECTOR_X = 1,
+  CONNECTORX_PRODUCT_ANIMATE = 2,
+  CONNECTORX_PRODUCT_PRO = 3,
+} connectorx_product_t;
+
 // Bits of the flags of setAnimation and setAnimationGroup.
 typedef enum connectorx_animation_flag {
   CONNECTORX_ANIMATION_FLAG_REVERSED = 1,
@@ -292,6 +299,15 @@ typedef struct connectorx_request_led_frame_response {
   uint16_t led_count;
 } LUMYN_CODE_PACKED connectorx_request_led_frame_response_t;
 LUMYN_CODE_CHECK_SIZE(connectorx_request_led_frame_response_t, 5);
+
+static inline const char *connectorx_product_name(connectorx_product_t value) {
+  switch (value) {
+    case CONNECTORX_PRODUCT_CONNECTOR_X: return "ConnectorX";
+    case CONNECTORX_PRODUCT_ANIMATE: return "Animate";
+    case CONNECTORX_PRODUCT_PRO: return "Pro";
+    default: return NULL;
+  }
+}
 
 static inline const char *connectorx_animation_name(connectorx_animation_t value) {
   switch (value) {
